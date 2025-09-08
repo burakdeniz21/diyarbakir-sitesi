@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title data-i18n="places_title">Diyarbakır’ın Önemli Yerleri</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body { background:#f6fff6; }
+    .card img { height:220px; object-fit:cover; }
+  </style>
+</head>
+<body class="bg-light">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html" data-i18n="brand">🌿 Diyarbakır</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div id="navbarNav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="yemekler.html" data-i18n="nav_food">🍲 Yemekler</a></li>
+        <li class="nav-item"><a class="nav-link" href="neler-yapilir.html" data-i18n="nav_do">🎉 Neler Yapılabilir?</a></li>
+        <li class="nav-item"><a class="nav-link" href="fotograflar.html" data-i18n="nav_photos">📷 Fotoğraflar</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="onemli-yerler.html" data-i18n="nav_places">📍 Önemli Yerler</a></li>
+        <li class="nav-item"><a class="nav-link" href="sosyokulturel.html" data-i18n="nav_soc">🌍 Sosyo-Kültürel</a></li>
+      </ul>
+
+      <!-- TEK dil seçici -->
+      <select id="langSelect" class="form-select form-select-sm w-auto ms-2" onchange="changeLang(this.value)">
+        <option value="tr">TR</option>
+        <option value="en">EN</option>
+        <option value="ku">KU</option>
+        <option value="ar">AR</option>
+      </select>
+    </div>
+  </div>
+</nav>
+
+<!-- İÇERİK -->
+<div class="container my-5">
+  <h1 class="text-success" data-i18n="places_title">Önemli Yerler ve Konumlar</h1>
+
+  <!-- Ulu Camii kart + harita -->
+  <div class="row g-4 align-items-stretch mt-2">
+    <div class="col-md-4">
+      <div class="card shadow-sm h-100">
+        <img src="https://avatars.mds.yandex.net/i?id=b9629a1dc02f46371a55c64bbf6a9bb0a3c527f8-5350403-images-thumbs&n=13" class="card-img-top" alt="Ulu Camii" />
+        <div class="card-body">
+          <h5 class="card-title" data-i18n="place1">Ulu Camii</h5>
+          <p class="card-text">
+            Diyarbakır Ulu Camii, kentin en eski ve en önemli ibadet mekânlarından biridir.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-8">
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.google.com/maps?q=Diyarbak%C4%B1r%20Ulu%20Camii&output=embed" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hasanpaşa Hanı -->
+  <div class="row g-4 align-items-stretch mt-4">
+    <div class="col-md-4">
+      <div class="card shadow-sm h-100">
+        <img src="https://avatars.mds.yandex.net/i?id=1a3e7a4e2c6e3d6f1a3ff1a5b9c8f1f8eaf3c1b5-9188130-images-thumbs&n=13" class="card-img-top" alt="Hasanpaşa Hanı" />
+        <div class="card-body">
+          <h5 class="card-title" data-i18n="place2">Hasanpaşa Hanı</h5>
+          <p class="card-text">
+            Osmanlı döneminden kalma han; günümüzde kahvaltı ve alışveriş için popülerdir.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-8">
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.google.com/maps?q=Hasanpa%C5%9Fa%20Han%C4%B1%20Diyarbak%C4%B1r&output=embed" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- On Gözlü Köprü -->
+  <div class="row g-4 align-items-stretch mt-4">
+    <div class="col-md-4">
+      <div class="card shadow-sm h-100">
+        <img src="https://avatars.mds.yandex.net/i?id=28aaf48f79bb14e6ff76e73af4a9e6af85643780-9204832-images-thumbs&n=13" class="card-img-top" alt="On Gözlü Köprü" />
+        <div class="card-body">
+          <h5 class="card-title" data-i18n="place3">On Gözlü Köprü</h5>
+          <p class="card-text">
+            Dicle Nehri üzerindeki tarihî köprü; şehrin simge yapılarındandır.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-8">
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.google.com/maps?q=On%20G%C3%B6zl%C3%BC%20K%C3%B6pr%C3%BC%20Diyarbak%C4%B1r&output=embed" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-success text-white text-center py-3" data-i18n="footer">
+  © 2025 Diyarbakır Önemli Yerler
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lang.js"></script>
+</body>
+</html>

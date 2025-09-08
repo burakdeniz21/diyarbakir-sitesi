@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title data-i18n="todo_title">Diyarbakır’da Neler Yapılabilir?</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body{background:#f6fff6}
+    .lang-select{margin-left:1rem}
+  </style>
+</head>
+<body class="bg-light">
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html" data-i18n="brand">🌿 Diyarbakır</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div id="navbarNav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="yemekler.html" data-i18n="nav_food">🍲 Yemekler</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="neler-yapilir.html" data-i18n="nav_do">🎉 Neler Yapılabilir?</a></li>
+        <li class="nav-item"><a class="nav-link" href="fotograflar.html" data-i18n="nav_photos">📷 Fotoğraflar</a></li>
+        <li class="nav-item"><a class="nav-link" href="onemli-yerler.html" data-i18n="nav_places">📍 Önemli Yerler</a></li>
+        <li class="nav-item"><a class="nav-link" href="sosyokulturel.html" data-i18n="nav_soc">🌍 Sosyo-Kültürel</a></li>
+      </ul>
+
+      <!-- tek dil seçici -->
+      <select id="langSelect" class="form-select form-select-sm w-auto ms-2" onchange="changeLang(this.value)">
+        <option value="tr">TR</option>
+        <option value="en">EN</option>
+        <option value="ku">KU</option>
+        <option value="ar">AR</option>
+      </select>
+    </div>
+  </div>
+</nav>
+
+<!-- SAYFA İÇERİĞİ -->
+<div class="container my-5">
+  <h1 class="text-success" data-i18n="todo_title">Diyarbakır’da Neler Yapılabilir?</h1>
+
+  <ul class="list-group mt-3">
+    <li class="list-group-item" data-i18n="todo_li1">📸 Tarihi surlarda yürüyüş yap</li>
+    <li class="list-group-item" data-i18n="todo_li2">🍲 Ciğer kebabı ve kaburga dolması tat</li>
+    <li class="list-group-item" data-i18n="todo_li3">🛍 Hasanpaşa Hanı’nda kahvaltı yap</li>
+    <li class="list-group-item" data-i18n="todo_li4">🕌 Ulu Camii’yi ziyaret et</li>
+    <li class="list-group-item" data-i18n="todo_li5">🎶 Diyarbakır türküleriyle kültür gecelerine katıl</li>
+  </ul>
+
+  <img src="https://iaysr.tmgrup.com.tr/7a8a33/0/0/0/0/2048/1117?u=https://iysr.tmgrup.com.tr/2022/09/11/mezopotamyanin-kalbi-diyarbakir-1662920943417.jpeg"
+         class="img-fluid rounded mt-3" alt="Diyarbakır Gezilecek Yerler" />
+  <img src="https://iaysr.tmgrup.com.tr/7a8a33/0/0/0/0/2048/1117?u=https://iysr.tmgrup.com.tr/2022/09/11/mezopotamyanin-kalbi-diyarbakir-1662920943417.jpeg"
+       class="img-fluid rounded mt-3" alt="Diyarbakır Gezilecek Yerler" />
+</div>
+
+<footer class="bg-success text-white text-center py-3" data-i18n="footer">
+  © 2025 Diyarbakır Aktiviteleri
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lang.js"></script>
+</body>
+</html>

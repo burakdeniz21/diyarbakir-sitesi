@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title data-i18n="soc_title">Diyarbakır’ın Sosyo-Kültürel Yapısı</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body { background:#f6fff6; }
+    .img-top { max-height:420px; object-fit:cover; width:100%; }
+  </style>
+</head>
+<body class="bg-light">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html" data-i18n="brand">🌿 Diyarbakır</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div id="navbarNav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="yemekler.html" data-i18n="nav_food">🍲 Yemekler</a></li>
+        <li class="nav-item"><a class="nav-link" href="neler-yapilir.html" data-i18n="nav_do">🎉 Neler Yapılabilir?</a></li>
+        <li class="nav-item"><a class="nav-link" href="fotograflar.html" data-i18n="nav_photos">📷 Fotoğraflar</a></li>
+        <li class="nav-item"><a class="nav-link" href="onemli-yerler.html" data-i18n="nav_places">📍 Önemli Yerler</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="sosyokulturel.html" data-i18n="nav_soc">🌍 Sosyo-Kültürel</a></li>
+      </ul>
+
+      <!-- tek dil seçici -->
+      <select id="langSelect" class="form-select form-select-sm w-auto ms-2" onchange="changeLang(this.value)">
+        <option value="tr">TR</option>
+        <option value="en">EN</option>
+        <option value="ku">KU</option>
+        <option value="ar">AR</option>
+      </select>
+    </div>
+  </div>
+</nav>
+
+<!-- İÇERİK -->
+<div class="container my-5">
+  <h1 class="text-success" data-i18n="soc_title">Sosyo-Kültürel ve Sosyo-Politik Yapı</h1>
+
+  <p data-i18n="soc_p1">
+    Diyarbakır, tarih boyunca çok kültürlü yapısıyla bilinir. Türk, Kürt, Arap, Ermeni ve Süryani toplulukları
+    yüzyıllarca burada yaşamıştır. Günümüzde de kültürel çeşitlilik şehrin en önemli özelliklerindendir.
+  </p>
+
+  <p data-i18n="soc_p2">
+    Politik olarak da her dönemde önemli bir merkez olan Diyarbakır, günümüzde bölgenin en büyük şehirlerinden biri
+    olarak ekonomik, kültürel ve sosyal hayatın kalbidir.
+  </p>
+
+  <img src="https://avatars.mds.yandex.net/i?id=79c71bbac1ac23f02f9e6958f2e1352ea1b7ac12-5869158-images-thumbs&n=13"
+       class="img-fluid rounded img-top mt-3" alt="Sosyo-Kültürel Diyarbakır" />
+
+  <p class="mt-4" data-i18n="soc_p3">
+    Amed jî di dîrokê de bi çandê pirreng tê nasîn. Civakên Tirk, Kurd, Ereb, Ermenî û Suryanî bi sedsalan
+    li vir dijiyan; îro jî cihêrengiya çandî hêsan tê dîtin.
+  </p>
+
+  <p data-i18n="soc_p4">
+    Amed di hemû deman de navenda siyasî ya girîng bûye; îro jî wekî bajarê mezin dilê jiyana aborî, çandî û civakî ye.
+  </p>
+
+  <img src="https://nupel.tv/wp-content/uploads/2025/01/83312375-koeln-demo-3-jpg-100-1920x1080-1.jpg"
+       class="img-fluid rounded img-top mt-3" alt="Toplumsal yaşamdan bir kare" />
+</div>
+
+<footer class="bg-success text-white text-center py-3" data-i18n="footer">
+  © 2025 Diyarbakır Sosyo-Kültürel Yapı
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lang.js"></script>
+</body>
+</html>

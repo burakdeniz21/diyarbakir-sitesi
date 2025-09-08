@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title data-i18n="photos_title">Diyarbakır Fotoğrafları</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body { background:#f6fff6; }
+    .card img { height:110px; object-fit:cover; }
+    .lang-select { margin-left:1rem; }
+  </style>
+</head>
+<body class="bg-light">
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html" data-i18n="brand">🌿 Diyarbakır</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div id="navbarNav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="yemekler.html" data-i18n="nav_food">🍲 Yemekler</a></li>
+        <li class="nav-item"><a class="nav-link" href="neler-yapilir.html" data-i18n="nav_do">🎉 Neler Yapılabilir?</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="fotograflar.html" data-i18n="nav_photos">📷 Fotoğraflar</a></li>
+        <li class="nav-item"><a class="nav-link" href="onemli-yerler.html" data-i18n="nav_places">📍 Önemli Yerler</a></li>
+        <li class="nav-item"><a class="nav-link" href="sosyokulturel.html" data-i18n="nav_soc">🌍 Sosyo-Kültürel</a></li>
+      </ul>
+
+      
+      <select id="langSelect" class="form-select form-select-sm w-auto ms-2" onchange="changeLang(this.value)">
+        <option value="tr">TR</option>
+        <option value="en">EN</option>
+        <option value="ku">KU</option>
+        <option value="ar">AR</option>
+      </select>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container my-5">
+  <h1 class="text-success" data-i18n="photos_title">Diyarbakır Fotoğrafları</h1>
+
+  <div class="row g-3 mt-3">
+    <div class="col-md-4">
+      <img src="https://mucadelegazetesicomtr.teimg.com/crop/1280x720/mucadelegazetesi-com-tr/uploads/2023/12/mucadele-arsiv/diyarbakir-sur-isik.JPG"
+           class="img-fluid rounded" alt="Diyarbakır Sur ışık" />    
+    </div>
+    <div class="col-md-4">
+      <img src="https://www.diyarbakir.bel.tr/images/phocagallery/diyarbakir/thumbs/phoca_thumb_l__glt0351re.jpg"
+           class="img-fluid rounded" alt="Diyarbakır şehir görüntüsü" />
+    </div>
+    <div class="col-md-4">
+      <img src="https://live.staticflickr.com/3942/15033251024_5c24bbf21d_b.jpg"
+           class="img-fluid rounded" alt="Diyarbakır surlar" />
+    </div>
+    <div class="col-md-4">
+      <img src="https://cdn1.ntv.com.tr/gorsel/osjQsKMG0keI4Zo8R-d0yw.jpg?width=1000&mode=both&scale=both&v=1601359147055"
+           class="img-fluid rounded" alt="Diyarbakır genel manzara" />
+    </div>
+    <div class="col-md-4">
+      <img src="https://avatars.mds.yandex.net/i?id=39339f2e6217ed8de4e517198ee51993a04f6e68-5280865-images-thumbs&n=13"
+           class="img-fluid rounded" alt="On Gözlü Köprü" />
+    </div>
+    <div class="col-md-4">
+      <img src="https://i.pinimg.com/originals/43/d1/24/43d124d666e970b54773bc80ca7ee746.jpg"
+           class="img-fluid rounded" alt="Hevsel Bahçeleri" />
+    </div>
+  </div>
+</div>
+
+<footer class="bg-success text-white text-center py-3" data-i18n="footer">
+  © 2025 Diyarbakır Fotoğrafları
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lang.js"></script>
+</body>
+</html>

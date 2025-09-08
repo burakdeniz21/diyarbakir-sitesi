@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title data-i18n="foods_title">🍲 Diyarbakır Yemekleri</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body { background:#fffdf6; }
+    .card img { height:220px; object-fit:cover; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html" data-i18n="brand">🌿 Diyarbakır</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="yemekler.html" data-i18n="nav_food">🍲 Yemekler</a></li>
+        <li class="nav-item"><a class="nav-link" href="neler-yapilir.html" data-i18n="nav_do">🎉 Neler Yapılabilir?</a></li>
+        <li class="nav-item"><a class="nav-link" href="fotograflar.html" data-i18n="nav_photos">📷 Fotoğraflar</a></li>
+        <li class="nav-item"><a class="nav-link" href="onemli-yerler.html" data-i18n="nav_places">📍 Önemli Yerler</a></li>
+        <li class="nav-item"><a class="nav-link" href="sosyokulturel.html" data-i18n="nav_soc">🌍 Sosyo-Kültürel</a></li>
+      </ul>
+
+      <!-- tek dil seçici -->
+      <select id="langSelect" class="form-select form-select-sm w-auto ms-2" onchange="changeLang(this.value)">
+        <option value="tr">TR</option>
+        <option value="en">EN</option>
+        <option value="ku">KU</option>
+        <option value="ar">AR</option>
+      </select>
+    </div>
+  </div>
+</nav>
+
+<!-- BAŞLIK -->
+<header class="bg-light text-center py-5">
+  <h1 class="text-success fw-bold" data-i18n="foods_title">🍲 Diyarbakır Yemekleri</h1>
+  <p class="text-muted" data-i18n="foods_sub">Güneydoğu mutfağının en özel lezzetleri</p>
+</header>
+
+<!-- İÇERİK -->
+<main class="container my-5">
+  <div class="row g-4">
+
+    <!-- Kaburga Dolması -->
+    <div class="col-md-4">
+      <div class="card shadow-sm h-100">
+        <img src="https://cdn.gezelim.com/2023/10/kaburga-dolmasi.jpg" class="card-img-top" alt="Kaburga Dolması" />
+        <div class="card-body">
+          <h5 class="card-title" data-i18n="food1">Kaburga Dolması</h5>
+          <p class="card-text" data-i18n="food1_p">İç pilavla doldurulmuş kuzu kaburgası, Diyarbakır mutfağının simgesidir.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ciğer Kebabı -->
+    <div class="col-md-4">
+      <div class="card shadow-sm h-100">
+        <img src="https://iatkv.tmgrup.com.tr/525f0f/1200/675/0/0/864/486?u=https%3A%2F%2Fitkv.tmgrup.com.tr%2F2024%2F06%2F21%2F1718929927875.jpeg" class="card-img-top" alt="Ciğer Kebabı" />
+        <div class="card-body">
+          <h5 class="card-title" data-i18n="food2">Ciğer Kebabı</h5>
+          <p class="card-text" data-i18n="food2_p">Sabah kahvaltılarında bile tüketilen, şişte közde pişen yerel lezzet.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Meyan Şerbeti -->
+    <div class="col-md-4">
+      <div class="card shadow-sm h-100">
+        <img src="https://i.pinimg.com/736x/1a/93/1d/1a931ddb87a7515c8176c2810baf8918.jpg" class="card-img-top" alt="Meyan Şerbeti" />
+        <div class="card-body">
+          <h5 class="card-title" data-i18n="food3">Meyan Şerbeti</h5>
+          <p class="card-text" data-i18n="food3_p">Serinletici ve şifalı bir içecek; yaz aylarının vazgeçilmezi.</p>
+        </div>
+      </div>
+    </div>
+
+   
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-success text-white text-center py-3" data-i18n="footer">
+  © 2025 Diyarbakır Yemekleri
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lang.js"></script>
+</body>
+</html>
